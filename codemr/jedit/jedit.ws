@@ -1,0 +1,1 @@
+{"jedit":{"name":"jedit","packages":{"org.gjt.sp.jedit":{"packageName":"org.gjt.sp.jedit","isAll":false,"classes":["Lorg/gjt/sp/jedit/jEdit$FirewallAuthenticator;","Lorg/gjt/sp/jedit/jEdit$DockingLayoutSetter;","Lorg/gjt/sp/jedit/jEdit$JEditPropertyManager;","Lorg/gjt/sp/jedit/jEdit;","Lorg/gjt/sp/jedit/jEdit$MyFocusManager;"]}}}}

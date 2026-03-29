@@ -1,0 +1,1 @@
+{"jedit":{"name":"jedit","packages":{"org.gjt.sp.jedit":{"packageName":"org.gjt.sp.jedit","isAll":false,"classes":["Lorg/gjt/sp/jedit/Buffer;"]}}}}
